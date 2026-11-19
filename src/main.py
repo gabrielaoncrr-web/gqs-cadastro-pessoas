@@ -23,8 +23,9 @@ def cadastrar_pessoa(cadastro):
     nome = input("Informe o nome: ")
     idade = int(input("Informe a idade: "))
     email = input("Informe o email: ")
+    telefone = input("Informe telefone:")
 
-    cadastro.cadastrar(nome, idade, email)
+    cadastro.cadastrar(nome, idade, email, telefone)
 
     if idade >= 18:
         print("Situacao: Maior de idade")
@@ -37,6 +38,7 @@ def exibir_pessoa(pessoa):
     print("Nome: " + pessoa.getNome())
     print("Idade: " + str(pessoa.getIdade()))
     print("E-mail: " + pessoa.getEmail())
+    print("Telefone" + pessoa.getTelefone())
 
     if pessoa.getIdade() >= 18:
         print("Situacao: Maior de idade")
@@ -66,12 +68,14 @@ def alterar_pessoa(cadastro):
         novo_nome = input("Novo nome: ")
         nova_idade = int(input("Nova idade: "))
         novo_email = input("Novo e-mail: ")
+        novo_telefone = input("Novo telefone:")
 
         cadastro.alterar(
             procurado,
             novo_nome,
             nova_idade,
-            novo_email
+            novo_email,
+            novo_telefone
         )
 
         print("Pessoa alterada!")
