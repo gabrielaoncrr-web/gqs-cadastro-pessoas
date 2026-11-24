@@ -5,13 +5,12 @@ def test_cadastrar_pessoa():
     """Confere armazenamento e quantidade."""
     cadastro = CadastroPessoas()
     cadastro.cadastrar("Ana", 20, "ana@example.com")
+
     pessoas = cadastro.listar()
     assert len(pessoas) == 1
     assert pessoas[0].getNome() == "Ana"
     assert pessoas[0].getIdade() == 20
     assert pessoas[0].getEmail() == "ana@example.com"
-
-   
 
 def test_buscar_por_nome():
     """Encontra uma pessoa já cadastrada."""
