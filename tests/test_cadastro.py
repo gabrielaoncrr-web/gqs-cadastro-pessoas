@@ -23,3 +23,16 @@ def test_buscar_por_nome():
     assert encontrada.getNome() == "Ana"
     assert encontrada.getIdade() == 20
     assert encontrada.getEmail() == "ana@example.com"
+    
+def test_remover_pessoa():
+    """Confere se a pessoa é removida corretamente."""
+    from repositorio_pessoas_memoria import RepositorioPessoasMemoria
+    from pessoa import Pessoa
+    
+    repo = RepositorioPessoasMemoria()
+    p = Pessoa("Carlos", 40, "carlos@email.com", "12345")
+    repo.cadastrar(p)
+    
+    assert repo.buscar("Carlos") is not None
+    repo.remover("Carlos") 
+    assert repo.buscar("Carlos") is None
