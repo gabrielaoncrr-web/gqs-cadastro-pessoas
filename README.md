@@ -24,3 +24,6 @@ python cadastro.py
 O sistema possui persistência de dados utilizando **MySQL**, que é configurado e executado através do **Docker Compose**.
 
 
+## Como rodar os testes
+Para executar os testes automatizados, utilize o comando:
+`python -m pytest`
