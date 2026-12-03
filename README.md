@@ -35,3 +35,4 @@ O banco MySQL é executado via Docker. Para subir o container, utilize:
 - `src/`: Código-fonte.
 - `tests/`: Testes automatizados.
 - `infra/`: Configurações de Docker.
+Projeto finalizado e pronto para avaliação.
