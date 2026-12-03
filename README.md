@@ -20,3 +20,7 @@ Utilizar um mesmo projeto para aplicar, progressivamente, conceitos e práticas 
 Execute o programa pelo terminal:
 
 python cadastro.py
+## Banco de Dados e Infraestrutura
+O sistema possui persistência de dados utilizando **MySQL**, que é configurado e executado através do **Docker Compose**.
+
+
