@@ -184,3 +184,8 @@ Confirme que:
 - não existem alterações pendentes no repositório.
 
 Somente depois dessas verificações a alteração deve ser integrada à branch principal.
+
+## Padrões de Código
+- Utilizar snake_case para variáveis e funções.
+- Utilizar PascalCase para nomes de classes.
+- Antes de commitar, rodar o Pylint para garantir a nota máxima.
