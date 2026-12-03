@@ -31,3 +31,7 @@ Para executar os testes automatizados, utilize o comando:
 ## Como subir o banco de dados
 O banco MySQL é executado via Docker. Para subir o container, utilize:
 `docker compose -f infra/compose.yaml up -d`
+## Estrutura de Diretórios
+- `src/`: Código-fonte.
+- `tests/`: Testes automatizados.
+- `infra/`: Configurações de Docker.
