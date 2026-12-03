@@ -27,3 +27,7 @@ O sistema possui persistência de dados utilizando **MySQL**, que é configurado
 ## Como rodar os testes
 Para executar os testes automatizados, utilize o comando:
 `python -m pytest`
+
+## Como subir o banco de dados
+O banco MySQL é executado via Docker. Para subir o container, utilize:
+`docker compose -f infra/compose.yaml up -d`
