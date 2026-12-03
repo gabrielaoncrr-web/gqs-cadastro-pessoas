@@ -1,0 +1,39 @@
+*   [33mff0b136[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mteste-telefone[m[33m, [m[1;31mupstream/main[m[33m)[m Merge pull request #2 from gabrielaoncrr-web/feat-telefone
+[31m|[m[32m\[m  
+[31m|[m * [33m9fa33d1[m[33m ([m[1;31morigin/feat-telefone[m[33m, [m[1;32mfeat-telefone[m[33m)[m feat: adiciona campo telefone ao cadastro
+[31m|[m[31m/[m  
+*   [33mba2a981[m Merge pull request #1 from guidomi/feature-remover-pessoa
+[33m|[m[34m\[m  
+[33m|[m * [33mb290c8c[m[33m ([m[1;31mupstream/feature-remover-pessoa[m[33m, [m[1;31morigin/feature-remover-pessoa[m[33m)[m Atualização: Remover Pessoa
+[33m|[m[33m/[m  
+* [33m3152f2e[m Atualização: Implemetacao persistencia MySQL e integra ao cadastro
+* [33m45e7a46[m Correção: alteracao ao repositorio e implementa base em memoria
+* [33m20f3830[m infra: configura MySQL principal e replica com Docker
+*   [33m39a1d04[m Merge pull request #1 from jrlamb/feature/gcs-01-repositorio-pessoas
+[35m|[m[36m\[m  
+[35m|[m * [33m6eee591[m refactor: GCS-01 separa armazenamento de pessoas
+[35m|[m[35m/[m  
+* [33m7094755[m chore: executa pytest no pre-commit
+* [33mebd60ee[m test: verifica cadastro e busca
+* [33mcbfd6bc[m chore: prepara ambiente da aula 9
+* [33me28c402[m docs: atualiza orientacoes de contribuicao
+*   [33m2561c25[m Merge branch 'refactor/orientacao-objetos'
+[1;31m|[m[1;32m\[m  
+[1;31m|[m * [33me7be830[m docs: atualiza orientacoes de contribuicao
+[1;31m|[m * [33mfcbe0d5[m refactor: separa interface da aplicação
+[1;31m|[m * [33m4d5b556[m refactor: encapsula operacoes em CadastroPessoas
+[1;31m|[m * [33m6b23305[m refactor: cria classe Pessoa
+[1;31m|[m * [33mc379827[m refactor: reorganiza estrutura do projeto
+[1;31m|[m[1;31m/[m  
+* [33m60d423c[m Configura Pylint e pre-commit
+* [33mfe6c79f[m Correções e ajustes provenientes do pylint
+* [33mb68499a[m Versionamento do formulário de inspeção
+* [33m348420a[m Refactor: modulariza analise do cadastro
+* [33ma5e9726[m Adiciona analise de pessoa cadastrada
+* [33m1aa3e6c[m Docs: adiciona README do projeto
+* [33mb823355[m Feat: listar pessoas
+* [33m2f7b59f[m Quarta feature: alterar pessoa
+* [33m5354507[m Terceira feature: consulta pessoa
+* [33m7559908[m Segunda feature: uso de listas e ajustes necessários
+* [33md9f05c7[m Primeira feature: exibir menu
+* [33m240d9b1[m Commit inicial: código inspecionado e revisado

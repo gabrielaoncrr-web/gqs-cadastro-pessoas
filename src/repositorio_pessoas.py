@@ -19,4 +19,4 @@ class RepositorioPessoas(ABC):
     @abstractmethod
     def remover(self, nome):
         """Remove uma pessoa pelo nome."""
-        passs
+        pass

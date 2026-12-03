@@ -1,5 +1,9 @@
+"""Classe pessoa"""
+
 class Pessoa:
-    def __init__(self, nome, idade, email, telefone):
+    """definição da classe"""
+
+    def __init__(self, nome, idade, email, telefone=None):
         self.__nome = nome
         self.__idade = idade
         self.__email = email

@@ -1,8 +1,12 @@
+"""Módulo de persistência de pessoas utilizando MySQL."""
 import mysql.connector
-from repositorio_pessoas import RepositorioPessoas
 from pessoa import Pessoa
+from repositorio_pessoas import RepositorioPessoas
+
 
 class RepositorioPessoasMySQL(RepositorioPessoas):
+    """DAO para manipulação de pessoas em banco MySQL."""
+
     def __init__(self):
         self.__conexao = mysql.connector.connect(
             host="127.0.0.1",
@@ -16,13 +20,28 @@ class RepositorioPessoasMySQL(RepositorioPessoas):
         self.__criar_tabela()
 
     def __criar_tabela(self):
-        sql = "CREATE TABLE IF NOT EXISTS pessoa (id INT AUTO_INCREMENT PRIMARY KEY, nome VARCHAR(100) NOT NULL, idade INT NOT NULL, email VARCHAR(100) NOT NULL, telefone VARCHAR(20))"
+        sql = (
+            "CREATE TABLE IF NOT EXISTS pessoa ("
+            "id INT AUTO_INCREMENT PRIMARY KEY, "
+            "nome VARCHAR(100) NOT NULL, "
+            "idade INT NOT NULL, "
+            "email VARCHAR(100) NOT NULL, "
+            "telefone VARCHAR(20))"
+        )
         self.__cursor.execute(sql)
         self.__conexao.commit()
 
     def cadastrar(self, pessoa):
-        sql = "INSERT INTO pessoa (nome, idade, email, telefone) VALUES (%s, %s, %s, %s)"
-        valores = (pessoa.getNome(), pessoa.getIdade(), pessoa.getEmail(), pessoa.getTelefone())
+        sql = (
+            "INSERT INTO pessoa (nome, idade, email, telefone) "
+            "VALUES (%s, %s, %s, %s)"
+        )
+        valores = (
+            pessoa.getNome(),
+            pessoa.getIdade(),
+            pessoa.getEmail(),
+            pessoa.getTelefone(),
+        )
         self.__cursor.execute(sql, valores)
         self.__conexao.commit()
         return True
@@ -45,8 +64,17 @@ class RepositorioPessoasMySQL(RepositorioPessoas):
         return pessoas
 
     def alterar(self, nome, nova_pessoa):
-        sql = "UPDATE pessoa SET nome = %s, idade = %s, email = %s, telefone = %s WHERE nome = %s"
-        valores = (nova_pessoa.getNome(), nova_pessoa.getIdade(), nova_pessoa.getEmail(), nova_pessoa.getTelefone(), nome)
+        sql = (
+            "UPDATE pessoa SET nome = %s, idade = %s, email = %s, telefone = %s "
+            "WHERE nome = %s"
+        )
+        valores = (
+            nova_pessoa.getNome(),
+            nova_pessoa.getIdade(),
+            nova_pessoa.getEmail(),
+            nova_pessoa.getTelefone(),
+            nome,
+        )
         self.__cursor.execute(sql, valores)
         self.__conexao.commit()
         return self.__cursor.rowcount > 0
