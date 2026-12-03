@@ -1,9 +1,12 @@
 from pessoa import Pessoa
+from repositorio_pessoas_memoria import RepositorioPessoasMemoria
 
 class CadastroPessoas:
-    def __init__(self, repositorio):
+    def __init__(self, repositorio=None):
+        if repositorio is None:
+            repositorio = RepositorioPessoasMemoria()
         self.__repositorio = repositorio
-        
+                
     def cadastrar(self, nome, idade, email, telefone):
         nova_pessoa = Pessoa(nome, idade, email, telefone)
         return self.__repositorio.cadastrar(nova_pessoa)

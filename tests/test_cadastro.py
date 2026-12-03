@@ -4,7 +4,7 @@ from cadastro import CadastroPessoas
 def test_cadastrar_pessoa():
     """Confere armazenamento e quantidade."""
     cadastro = CadastroPessoas()
-    cadastro.cadastrar("Ana", 20, "ana@example.com")
+    cadastro.cadastrar("Ana", 20, "ana@example.com", "99999-9999")
 
     pessoas = cadastro.listar()
     assert len(pessoas) == 1
@@ -15,7 +15,7 @@ def test_cadastrar_pessoa():
 def test_buscar_por_nome():
     """Encontra uma pessoa já cadastrada."""
     cadastro = CadastroPessoas()
-    cadastro.cadastrar("Ana", 20, "ana@example.com")
+    cadastro.cadastrar("Ana", 20, "ana@example.com", "99999-9999")
 
     encontrada = cadastro.buscarPorNome("Ana")
 
